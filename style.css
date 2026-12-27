@@ -375,6 +375,22 @@ footer { background: var(--ink); color: var(--paper); padding: 36px 0 0; }
 }
 .article-body pre code { background: none; border: none; padding: 0; color: inherit; font-size: 13.5px; line-height: 1.6; }
 
+/* Desenhos de arquitetura: versão larga no computador, vertical no celular */
+.diagram { width: min(1000px, calc(100vw - 64px)); margin: 34px 0 38px 50%; transform: translateX(-50%); }
+.diagram svg { display: block; width: 100%; height: auto; font-family: 'Shantell Sans', 'Comic Sans MS', cursive; }
+.diagram .d-curto { display: none; }
+.diagram figcaption { max-width: 656px; margin: 14px auto 0; font-size: 14px; opacity: 0.75; }
+@media (max-width: 760px) {
+  .diagram .d-largo { display: none; }
+  .diagram .d-curto { display: block; max-width: 420px; margin: 0 auto; }
+}
+
+.table-wrap { overflow-x: auto; margin: 0 0 26px; border: 2.5px solid var(--ink); border-radius: 12px; }
+.article-body table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.article-body th, .article-body td { text-align: left; vertical-align: top; padding: 12px 16px; border-bottom: 1.5px solid var(--ink); }
+.article-body th { background: var(--yellow); font-weight: 700; }
+.article-body tr:last-child td { border-bottom: none; }
+
 .callout {
   background: var(--paper); border: 2.5px solid var(--ink); border-radius: 14px; padding: 22px 26px;
   margin: 0 0 30px; box-shadow: 6px 6px 0 var(--ink);
