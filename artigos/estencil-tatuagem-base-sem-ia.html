@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Antes de chamar a IA, fiz a versão sem IA | armelingu.</title>
+<meta name="description" content="Transformar foto em estêncil de tatuagem parece trabalho para um modelo generativo. Comecei pelo processamento clássico de imagem, para saber o que a IA precisa superar.">
+<meta name="theme-color" content="#FFF8EC">
+<link rel="canonical" href="https://armelingu.github.io/artigos/estencil-tatuagem-base-sem-ia.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="armelingu.">
+<meta property="og:url" content="https://armelingu.github.io/artigos/estencil-tatuagem-base-sem-ia.html">
+<meta property="og:title" content="Antes de chamar a IA, fiz a versão sem IA">
+<meta property="og:description" content="Transformar foto em estêncil de tatuagem parece trabalho para um modelo generativo. Comecei pelo processamento clássico de imagem, para saber o que a IA precisa superar.">
+<meta property="og:image" content="https://armelingu.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:published_time" content="2026-12-27">
+<meta property="article:author" content="Gustavo Armelin">
+<meta name="author" content="Gustavo Armelin">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Antes de chamar a IA, fiz a versão sem IA">
+<meta name="twitter:description" content="Transformar foto em estêncil de tatuagem parece trabalho para um modelo generativo. Comecei pelo processamento clássico de imagem, para saber o que a IA precisa superar.">
+<meta name="twitter:image" content="https://armelingu.github.io/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Antes de chamar a IA, fiz a versão sem IA",
+  "description": "Transformar foto em estêncil de tatuagem parece trabalho para um modelo generativo. Comecei pelo processamento clássico de imagem, para saber o que a IA precisa superar.",
+  "datePublished": "2026-12-27",
+  "dateModified": "2026-12-27",
+  "inLanguage": "pt-BR",
+  "url": "https://armelingu.github.io/artigos/estencil-tatuagem-base-sem-ia.html",
+  "image": "https://armelingu.github.io/og.png",
+  "author": {
+    "@type": "Person",
+    "name": "Gustavo Armelin",
+    "url": "https://armelingu.github.io/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Gustavo Armelin",
+    "url": "https://armelingu.github.io/"
+  },
+  "mainEntityOfPage": "https://armelingu.github.io/artigos/estencil-tatuagem-base-sem-ia.html"
+}
+</script>
+</head>
+<body>
+
+<div class="progress-bar" id="progress-bar"></div>
+
+<header>
+  <nav class="nav">
+    <a href="../index.html" class="mark">armelingu.</a>
+    <ul class="nav-links">
+      <li><a href="../index.html#sobre">Sobre</a></li>
+      <li><a href="../index.html#experiencia">Experiência</a></li>
+      <li><a href="../index.html#projetos">Projetos</a></li>
+      <li><a href="../index.html#artigos">Artigos</a></li>
+      <li><a href="../index.html#contato">Contato</a></li>
+    </ul>
+    <a href="../Curriculo_Gustavo_Armelin.pdf" class="nav-cv" target="_blank">Currículo</a>
+    <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="../index.html#sobre">Sobre</a>
+    <a href="../index.html#experiencia">Experiência</a>
+    <a href="../index.html#projetos">Projetos</a>
+    <a href="../index.html#artigos">Artigos</a>
+    <a href="../index.html#contato">Contato</a>
+    <a href="../Curriculo_Gustavo_Armelin.pdf" target="_blank" rel="noopener">Currículo</a>
+  </div>
+</header>
+
+<main>
+<section class="article-hero">
+  <div class="wrap">
+    <a href="../index.html#artigos" class="article-back">← Voltar aos artigos</a>
+    <div class="eyebrow">Visão computacional</div>
+    <h1>Antes de chamar a IA, fiz a versão sem IA</h1>
+    <div class="article-meta">
+      <span>27 de dezembro de 2026</span>
+      <span>4 min de leitura</span>
+    </div>
+  </div>
+</section>
+
+<article class="article-body">
+  <p>Para tatuar a partir de uma foto, o tatuador precisa antes de um estêncil: só as linhas que importam, prontas para passar para a pele. A foto tem fundo, sombra, textura de pelo, reflexo. O estêncil não pode ter quase nada disso.</p>
+  <p>O caminho óbvio em 2026 seria mandar a foto para um modelo de imagem e pedir o desenho. Vou testar isso. Mas, se eu começasse por aí, não teria como responder a pergunta que interessa: a IA melhora o resultado o bastante para justificar o custo, a espera e o risco de ela inventar um pedaço do desenho?</p>
+  <p>Então a primeira versão não tem modelo nenhum.</p>
+
+  <h2>A base: processamento clássico, no navegador</h2>
+  <p>É um protótipo em JavaScript puro. A foto não sai da máquina e não existe custo por imagem. O caminho é este:</p>
+  <ol>
+    <li>Ajuste de contraste.</li>
+    <li>Filtro guiado, que suaviza a textura e preserva as bordas.</li>
+    <li>Diferença de gaussianas em cada canal de cor, para achar as linhas.</li>
+    <li>Limiar duplo: uma linha fraca só fica se estiver ligada a um trecho forte.</li>
+    <li>Remoção dos fragmentos pequenos que sobraram.</li>
+    <li>Exportação em PNG com a resolução física gravada, para o arquivo carregar a medida certa em centímetros.</li>
+  </ol>
+
+  <h2>O que saiu em 8 fotos</h2>
+  <p>Rodei tudo com o mesmo ajuste, de propósito. Regular foto por foto deixaria o resultado mais bonito e a comparação inútil.</p>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Resultado</th><th>O que aconteceu</th></tr></thead>
+      <tbody>
+        <tr><td><strong>4 de 8</strong><br>Aproveitável</td><td>Águia, zebra e duas rosas. Formas bem definidas.</td></tr>
+        <tr><td><strong>3 de 8</strong><br>Precisa de limpeza</td><td>Coruja, arara e dália. A textura virou ruído.</td></tr>
+        <tr><td><strong>1 de 8</strong><br>Incompleto</td><td>Lótus. Pétalas de tom parecido ficaram sem separação.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Essa avaliação é visual, sem métrica e sem a opinião de um tatuador. Serve para decidir o próximo passo, não para dizer que o problema está 50% resolvido.</p>
+
+  <h2>Onde quebrou</h2>
+  <p><strong>Limiar único.</strong> A primeira versão cortava as linhas do lótus no meio. Com o limiar duplo, boa parte do contorno voltou.</p>
+  <p><strong>Sombra no fundo.</strong> O pontilhado e a hachura preencheram também o que estava atrás do objeto. Para o algoritmo, fundo escuro e sombra são a mesma coisa.</p>
+  <p><strong>Cache.</strong> Uma rodada inteira de testes usou a versão antiga do código, porque o navegador tinha guardado o arquivo. Precisei refazer. Resultado de teste sem a versão que o gerou não vale muito.</p>
+
+  <div class="callout">
+    <span class="label">O que a base me ensinou</span>
+    <p>Ela encontra bordas, mas não entende o que está vendo. Isso deixa claro o que cobrar da IA: separar o fundo, completar formas pouco visíveis e escolher quais detalhes importam. Se um modelo não for melhor nesses três pontos, ele só deixa o produto mais caro.</p>
+  </div>
+
+  <h2>A regra vem antes do resultado</h2>
+  <p>O próximo passo é comparar essa base com quatro alternativas: a mesma base com o fundo removido pelo BiRefNet, o Qwen-Image-Edit-2511, que tem pesos abertos, e dois modelos fechados, Nano Banana 3 e FLUX 3.</p>
+  <p>Escrevi os critérios antes de rodar qualquer um deles, para não escolher a régua depois de ver o desenho:</p>
+  <ul>
+    <li>10 fotos, 3 rodadas por modelo, sempre com o mesmo pedido.</li>
+    <li>Medidas automáticas: tinta fora do objeto, distância entre as linhas e as bordas da foto, fragmentos soltos, variação entre rodadas, tempo e custo.</li>
+    <li>Comparação humana às cegas, com uma pergunta só: qual você usaria com menos correção?</li>
+    <li>Mudou a identidade de um rosto ou inventou parte do corpo, está reprovado.</li>
+  </ul>
+  <p>A IA só entra no produto se vencer a base em pelo menos 7 das 10 fotos. Se dois modelos empatarem, fica o mais barato.</p>
+
+  <h2>O que ainda não sei</h2>
+  <p>Não sei qual modelo ganha, nem se algum ganha. Também não sei se o realismo, que foi onde a base mais sofreu, é onde o tatuador mais perde tempo. Isso é hipótese minha até alguém da área usar e reclamar.</p>
+  <p>Usei um assistente de IA para pesquisar e escrever parte do código. Conto os resultados da comparação no próximo artigo, inclusive se a versão sem IA ganhar.</p>
+
+  <div class="article-tags">
+    <span>IA</span><span>Visão computacional</span><span>Avaliação</span><span>JavaScript</span>
+  </div>
+</article>
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <a href="../index.html" class="mark">armelingu.</a>
+      <p>Build, integrate, scale. All days.</p>
+    </div>
+    <div class="footer-links">
+      <div class="footer-col">
+        <div class="stack-label">Navegação</div>
+        <a href="../index.html#sobre">Sobre</a>
+        <a href="../index.html#experiencia">Experiência</a>
+        <a href="../index.html#projetos">Projetos</a>
+        <a href="../index.html#artigos">Artigos</a>
+        <a href="../index.html#contato">Contato</a>
+      </div>
+      <div class="footer-col">
+        <div class="stack-label">Social</div>
+        <a href="mailto:armelingu@gmail.com">E-mail</a>
+        <a href="https://github.com/armelingu" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/in/gustavoarmelin" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="../Curriculo_Gustavo_Armelin.pdf" target="_blank">Currículo</a>
+      </div>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© <span id="year"></span> Gustavo Armelin</span>
+    <a href="../index.html#top" class="back-top">Voltar ao topo ↑</a>
+  </div>
+</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>
