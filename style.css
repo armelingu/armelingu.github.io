@@ -397,6 +397,8 @@ footer { background: var(--ink); color: var(--paper); padding: 36px 0 0; }
 .article-body h3 { font-size: 20px; font-weight: 700; margin: 34px 0 14px; }
 .article-body ul, .article-body ol { margin: 0 0 22px; padding-left: 22px; }
 .article-body li { font-size: 16.5px; margin-bottom: 10px; }
+.article-body .flow { margin: 0 0 30px; padding: 0; }
+.article-body .flow li { font-size: 13px; margin: 0; }
 .article-body strong { font-weight: 700; }
 .article-body code {
   font-family: 'JetBrains Mono', monospace; font-size: 14px; background: var(--gray-bg, #F5F7FC);
