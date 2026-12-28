@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=248a3498">
+<link rel="stylesheet" href="style.css?v=36b56de5">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -63,10 +63,10 @@
   <nav class="nav">
     <a href="#top" class="mark">armelingu.</a>
     <ul class="nav-links">
-      <li><a href="#sobre">Sobre</a></li>
-      <li><a href="#experiencia">Experiência</a></li>
+      <li><a href="#cases">Cases</a></li>
       <li><a href="#projetos">Projetos</a></li>
       <li><a href="#artigos">Artigos</a></li>
+      <li><a href="#sobre">Sobre</a></li>
       <li><a href="#contato">Contato</a></li>
     </ul>
     <a href="Curriculo_Gustavo_Armelin.pdf" class="nav-cv" target="_blank">Currículo</a>
@@ -75,10 +75,10 @@
     </button>
   </nav>
   <div class="mobile-menu" id="mobile-menu">
-    <a href="#sobre">Sobre</a>
-    <a href="#experiencia">Experiência</a>
+    <a href="#cases">Cases</a>
     <a href="#projetos">Projetos</a>
     <a href="#artigos">Artigos</a>
+    <a href="#sobre">Sobre</a>
     <a href="#contato">Contato</a>
     <a href="Curriculo_Gustavo_Armelin.pdf" target="_blank" rel="noopener">Currículo</a>
   </div>
@@ -96,120 +96,114 @@
   <section class="hero">
     <div class="spin-shape"></div>
     <div class="wrap">
-      <div class="badge">Build, integrate, scale. All days.</div>
-      <h1>Olá, eu sou <span class="accent">Gustavo Armelin</span></h1>
-      <p class="lede">Desenvolvo soluções em Python focadas em integração de sistemas: conecto ERPs legados a plataformas modernas através de APIs REST, webservices e automação de processos.</p>
+      <div class="badge">Gustavo Armelin, desenvolvedor backend</div>
+      <h1>Faço o sistema legado <span class="accent">conversar com o resto da empresa</span></h1>
+      <p class="lede">Integro ERPs como o TOTVS Protheus a sistemas modernos, com Python, APIs REST e automação de processos.</p>
       <div class="cta-row">
-        <a href="#experiencia" class="btn primary">Ver o que construí →</a>
+        <a href="#cases" class="btn primary">Ver os cases →</a>
         <a href="#contato" class="btn ghost">Entrar em contato</a>
       </div>
+      <ul class="proofs">
+        <li><strong>R$ 180 mil/ano</strong> a menos em licenças, com um Kanban próprio no lugar do Trello</li>
+        <li><strong>200+ pedidos</strong> de compra por semestre lançados em lote, sem digitação item a item</li>
+        <li><strong>13 relatórios</strong> no Power BI alimentados por uma réplica do ERP</li>
+      </ul>
     </div>
   </section>
 
-  <section id="sobre" class="body-section wrap">
-    <div class="section-head reveal">
-      <div class="eyebrow">Sobre mim</div>
-      <h2>Ponte entre negócio e tecnologia</h2>
-    </div>
-    <div class="about-grid reveal">
-      <div>
-        <p>Sou desenvolvedor backend com 4 anos de experiência construindo soluções que conectam sistemas corporativos a processos reais de negócio. Atuo em todas as camadas de desenvolvimento (backend, banco de dados e, quando necessário, frontend), sempre partindo do problema, não da ferramenta.</p>
-        <p>Meu trabalho vive na interseção entre ERP, integração de sistemas e automação: pipelines de dados para BI, gateways que traduzem protocolos legados para APIs modernas, e fluxos de aprovação que substituem processos manuais por software confiável.</p>
-      </div>
-      <div class="stack-card hard-shadow">
-        <div class="stack-group">
-          <div class="stack-label">Linguagens</div>
-          <div class="tags">
-            <span class="tag c1">Python</span>
-            <span class="tag c1">ADVPL</span>
-            <span class="tag c1">JavaScript</span>
-          </div>
-        </div>
-        <div class="stack-group">
-          <div class="stack-label">Backend & Dados</div>
-          <div class="tags">
-            <span class="tag c2">Flask</span>
-            <span class="tag c2">Django</span>
-            <span class="tag c2">MySQL</span>
-            <span class="tag c2">SQL Server</span>
-            <span class="tag c2">Redis</span>
-          </div>
-        </div>
-        <div class="stack-group">
-          <div class="stack-label">Integração</div>
-          <div class="tags">
-            <span class="tag c3">REST</span>
-            <span class="tag c3">SOAP</span>
-            <span class="tag c3">OData v4</span>
-            <span class="tag c3">OAuth2</span>
-            <span class="tag c3">ETL</span>
-          </div>
-        </div>
-        <div class="stack-group">
-          <div class="stack-label">Infra</div>
-          <div class="tags">
-            <span class="tag c4">Docker</span>
-            <span class="tag c4">Nginx</span>
-            <span class="tag c4">Celery</span>
-            <span class="tag c4">CI/CD</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="experiencia" class="body-section dark">
+  <section id="cases" class="body-section dark">
     <div class="wrap">
       <div class="section-head reveal">
-        <div class="eyebrow">Experiência</div>
-        <h2>Onde já construí</h2>
+        <div class="eyebrow">Cases</div>
+        <h2>Três problemas reais, do ERP ao usuário</h2>
+        <p class="section-note">Projetos feitos na HBR Aviação.</p>
       </div>
-      <div class="timeline-card hard-shadow reveal">
-        <div class="timeline-head">
-          <div>
-            <h3>Desenvolvedor Backend & Integrações</h3>
-            <div class="company">HBR Aviação</div>
-            <p class="trajectory">Estágio (2022) → Helpdesk (2023) → Suporte (2024) → Desenvolvedor (desde 2024)</p>
+      <div class="cases">
+        <article class="case-card hard-shadow reveal" id="case-pedidos">
+          <div class="case-head">
+            <h3>Do sistema de manutenção ao pedido no ERP</h3>
+            <p class="case-result"><strong>1 fluxo</strong> da ordem de serviço à nota fiscal</p>
           </div>
-          <div class="period">Desde 2022</div>
-        </div>
-        <ul class="timeline-list">
-          <li><strong>Gateway de integração</strong> que traduz requisições JSON/REST para XML/SOAP, permitindo que sistemas modernos consumam webservices legados de um ERP TOTVS Protheus (cadastro e consulta de clientes, fornecedores e estoque).</li>
-          <li><strong>Fluxo de pedidos de venda</strong> de peças e serviços do sistema de manutenção aeronáutica para o Protheus, com classificação contábil/fiscal automática, tela de preview, dashboard de KPIs e emissão de NF e nota de débito.</li>
-          <li>Camada de <strong>confiabilidade</strong> nessa integração: processamento concorrente com lock distribuído, idempotência, retries automáticos para erros transitórios e consolidação de itens duplicados por média ponderada.</li>
-          <li><strong>Automação de pedidos de compra</strong> para prestadores PJ: upload de planilha, validação automática e inclusão em lote via web service, atendendo à demanda semestral do RH de lançar mais de 200 pedidos.</li>
-          <li><strong>Workflow de aprovação por e-mail</strong>: fluxo sequencial de aprovadores com tela de decisão, disparado automaticamente na criação de cada pedido de compra.</li>
-          <li><strong>ProtheusData</strong>, plataforma de replicação de dados do ERP para um banco analítico, expondo relatórios de compras, estoque, financeiro e energy via API REST e OData v4 para consumo direto no Power BI.</li>
-          <li>Coautor de uma <strong>intranet corporativa</strong> em arquitetura de microsserviços, responsável pelo frontend e design system. O módulo de Kanban que ajudei a construir substituiu o Trello, eliminando um custo real de <strong class="counter" data-target="180" data-prefix="R$" data-suffix=" mil/ano">R$0 mil/ano</strong> em licenças.</li>
-        </ul>
+          <ol class="flow" aria-label="Fluxo da solução">
+            <li>Sistema de manutenção</li>
+            <li>Classificação e preview</li>
+            <li>Fila com lock</li>
+            <li>Protheus</li>
+            <li>NF e nota de débito</li>
+          </ol>
+          <dl class="case-body">
+            <div><dt>Problema</dt><dd>Pedidos de venda de peças e serviços nascem no sistema de manutenção aeronáutica, mas precisam existir no Protheus com a classificação contábil e fiscal certa.</dd></div>
+            <div><dt>O que fiz</dt><dd>A integração de ponta a ponta: classificação automática por tipo de ordem de serviço, tela de preview antes do envio, dashboard de KPIs e emissão de NF e nota de débito.</dd></div>
+            <div><dt>Decisão que importou</dt><dd>Tratar timeout como “não sei”, e não como falha. Idempotência e lock distribuído evitam que uma nova tentativa duplique o pedido.</dd></div>
+          </dl>
+          <a class="case-link" href="artigos/retry-idempotencia-soap.html">Ler: O retry salvou o job e duplicou o pedido →</a>
+        </article>
+        <article class="case-card hard-shadow reveal" id="case-protheusdata">
+          <div class="case-head">
+            <h3>ProtheusData: relatórios sem pesar no ERP</h3>
+            <p class="case-result"><strong>13 relatórios</strong> consumidos direto no Power BI</p>
+          </div>
+          <ol class="flow" aria-label="Fluxo da solução">
+            <li>Protheus</li>
+            <li>ETL diário e horário</li>
+            <li>Banco de réplica</li>
+            <li>API REST e OData v4</li>
+            <li>Power BI</li>
+          </ol>
+          <dl class="case-body">
+            <div><dt>Problema</dt><dd>Os relatórios precisavam dos dados do Protheus, e consultas pesadas não deveriam rodar em cima do ERP em produção.</dd></div>
+            <div><dt>O que fiz</dt><dd>Uma plataforma que replica os dados do ERP, em modo somente leitura, para um banco separado e os entrega por API REST e OData v4.</dd></div>
+            <div><dt>Decisão que importou</dt><dd>Duas estratégias de carga: comparação por hash, para não regravar o que não mudou, e paginação por chave nas tabelas financeiras com mais de 100 mil registros.</dd></div>
+          </dl>
+          <a class="case-link" href="artigos/deteccao-anomalias-etl.html">Ler: Detectando sync quebrado no ETL sem precisar de um LLM →</a>
+        </article>
+        <article class="case-card hard-shadow reveal" id="case-intranet">
+          <div class="case-head">
+            <h3>Intranet corporativa e o Kanban que substituiu o Trello</h3>
+            <p class="case-result"><strong>R$ 180 mil/ano</strong> a menos em licenças</p>
+          </div>
+          <ol class="flow" aria-label="Fluxo da solução">
+            <li>Navegador</li>
+            <li>Nginx</li>
+            <li>Módulos em Flask</li>
+            <li>MySQL, Redis e Celery</li>
+          </ol>
+          <dl class="case-body">
+            <div><dt>Problema</dt><dd>As licenças do Trello custavam cerca de R$ 15 mil por mês. Eliminar esse custo foi o que deu origem ao projeto.</dd></div>
+            <div><dt>O que fiz</dt><dd>Fui o principal responsável pelo frontend e pelo design system, e dividi o backend com outros dois desenvolvedores. São mais de 14 módulos, do helpdesk ao Kanban em tempo real.</dd></div>
+            <div><dt>Decisão que importou</dt><dd>Reunir tudo em uma plataforma de microsserviços, com controle de acesso por perfil e separação dos dados por empresa.</dd></div>
+          </dl>
+        </article>
       </div>
     </div>
   </section>
 
-  <section id="projetos" class="body-section wrap">
-    <div class="section-head reveal">
-      <div class="eyebrow">Projetos</div>
-      <h2>Open source</h2>
-    </div>
-    <div class="projects-grid">
-      <a class="project-card card-border reveal" href="https://github.com/armelingu/taskkill" target="_blank" rel="noopener">
-        <h3>Taskkill</h3>
-        <p>Gerenciador de tarefas com grafo de dependências e arquitetura de segurança completa: CSRF, rate limiting, prevenção de session fixation e headers de segurança. Deploy containerizado com TLS automático.</p>
-        <div class="project-tags"><span>Python</span><span>Flask</span><span>Docker</span><span>Caddy</span></div>
-        <span class="project-link">Ver no GitHub →</span>
-      </a>
-      <a class="project-card card-border reveal" href="https://github.com/armelingu/opencnab" target="_blank" rel="noopener" style="transition-delay: 0.08s">
-        <h3>OpenCNAB</h3>
-        <p>Biblioteca Python open source para gerar e ler arquivos de cobrança bancária nos padrões CNAB 400 e CNAB 240: remessa de boletos, retorno e integração com bancos brasileiros.</p>
-        <div class="project-tags"><span>Python</span><span>pytest</span><span>Fintech</span><span>CNAB</span></div>
-        <span class="project-link">Ver no GitHub →</span>
-      </a>
-      <a class="project-card card-border reveal" href="https://github.com/armelingu/mac-manager" target="_blank" rel="noopener" style="transition-delay: 0.16s">
-        <h3>Mac Manager</h3>
-        <p>CLI em Python para monitorar saúde, segurança e hardware de um Mac pelo terminal: dashboard ao vivo, auditoria de segurança e inventário de ferramentas de desenvolvimento. Distribuído via Homebrew.</p>
-        <div class="project-tags"><span>Python</span><span>CLI</span><span>macOS</span><span>Security</span></div>
-        <span class="project-link">Ver no GitHub →</span>
-      </a>
+  <section id="projetos" class="body-section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">Projetos</div>
+        <h2>Open source</h2>
+      </div>
+      <div class="projects-grid">
+        <a class="project-card featured card-border reveal" href="https://github.com/armelingu/opencnab" target="_blank" rel="noopener">
+          <h3>OpenCNAB</h3>
+          <p>Toda empresa que emite boleto registrado troca arquivos CNAB com o banco. Esta biblioteca Python gera a remessa e lê o retorno nos padrões CNAB 400 e CNAB 240, sem custo por boleto e sem dependências externas.</p>
+          <div class="project-tags"><span>Python</span><span>pytest</span><span>Fintech</span><span>CNAB</span></div>
+          <span class="project-link">Ver no GitHub →</span>
+        </a>
+        <a class="project-card card-border reveal" href="https://github.com/armelingu/mac-manager" target="_blank" rel="noopener">
+          <h3>Mac Manager</h3>
+          <p>CLI em Python para monitorar saúde, segurança e hardware de um Mac pelo terminal: dashboard ao vivo, auditoria de segurança e inventário de ferramentas. Distribuído via Homebrew.</p>
+          <div class="project-tags"><span>Python</span><span>CLI</span><span>macOS</span><span>Security</span></div>
+          <span class="project-link">Ver no GitHub →</span>
+        </a>
+        <a class="project-card card-border reveal" href="https://github.com/armelingu/taskkill" target="_blank" rel="noopener">
+          <h3>Taskkill</h3>
+          <p>Gerenciador de tarefas com grafo de dependências e segurança desde o início: CSRF, rate limiting, prevenção de session fixation e headers de segurança. Deploy em contêiner com TLS automático.</p>
+          <div class="project-tags"><span>Python</span><span>Flask</span><span>Docker</span><span>Caddy</span></div>
+          <span class="project-link">Ver no GitHub →</span>
+        </a>
+      </div>
     </div>
   </section>
 
@@ -235,36 +229,97 @@
           <h3>Detectando sync quebrado no ETL sem precisar de um LLM</h3>
           <p>Como um classificador estatístico simples (nada de machine learning chamativo) pegou falhas silenciosas num pipeline de dados.</p>
         </a>
-        <a class="article-card" href="artigos/rag-erp-legado.html">
-          <span class="date">11 de agosto de 2026</span>
-          <h3>RAG pra ERP legado: fazendo o Protheus responder sobre si mesmo</h3>
-          <p>Um experimento pessoal com RAG para consultar o dicionário de campos de um ERP TOTVS Protheus em linguagem natural.</p>
-        </a>
-        <a class="article-card" href="artigos/ia-gateway-integracao.html">
-          <span class="date">4 de agosto de 2026</span>
-          <h3>Usei IA para escrever meu gateway de integração</h3>
-          <p>Os três erros sutis que a IA cometeu, e que só peguei porque conhecia o domínio do ERP legado.</p>
-        </a>
+      </div>
+      <a class="more-link" href="artigos/">Ver todos os artigos →</a>
+    </div>
+  </section>
+
+  <section id="sobre" class="body-section">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow">Sobre mim</div>
+        <h2>Ponte entre negócio e tecnologia</h2>
+      </div>
+      <div class="about-grid reveal">
+        <div>
+          <p>Sou desenvolvedor backend com 4 anos de experiência conectando sistemas corporativos a processos reais de negócio. Começo pelo problema, não pela ferramenta, e vou do banco de dados ao frontend quando é preciso.</p>
+          <div id="experiencia" class="path">
+            <h3>HBR Aviação, desde 2022</h3>
+            <ol>
+              <li><span>2022</span> Estágio</li>
+              <li><span>2023</span> Helpdesk</li>
+              <li><span>2024</span> Suporte</li>
+              <li><span>Desde 2024</span> Desenvolvimento backend e integrações</li>
+            </ol>
+          </div>
+          <h3 class="also">Também construí</h3>
+          <ul class="also-list">
+            <li><strong>Gateway REST para SOAP</strong>, que abre os webservices do Protheus para sistemas modernos.</li>
+            <li><strong>Pedidos de compra em lote</strong>, com upload de planilha e validação automática.</li>
+            <li><strong>Aprovação por e-mail</strong>, em sequência, disparada a cada pedido de compra.</li>
+          </ul>
+        </div>
+        <div class="stack-card hard-shadow">
+          <div class="stack-group">
+            <div class="stack-label">Linguagens</div>
+            <div class="tags">
+              <span class="tag c1">Python</span>
+              <span class="tag c1">ADVPL</span>
+              <span class="tag c1">JavaScript</span>
+            </div>
+          </div>
+          <div class="stack-group">
+            <div class="stack-label">Backend & Dados</div>
+            <div class="tags">
+              <span class="tag c2">Flask</span>
+              <span class="tag c2">Django</span>
+              <span class="tag c2">MySQL</span>
+              <span class="tag c2">SQL Server</span>
+              <span class="tag c2">Redis</span>
+            </div>
+          </div>
+          <div class="stack-group">
+            <div class="stack-label">Integração</div>
+            <div class="tags">
+              <span class="tag c3">REST</span>
+              <span class="tag c3">SOAP</span>
+              <span class="tag c3">OData v4</span>
+              <span class="tag c3">OAuth2</span>
+              <span class="tag c3">ETL</span>
+            </div>
+          </div>
+          <div class="stack-group">
+            <div class="stack-label">Infra</div>
+            <div class="tags">
+              <span class="tag c4">Docker</span>
+              <span class="tag c4">Nginx</span>
+              <span class="tag c4">Celery</span>
+              <span class="tag c4">CI/CD</span>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section id="contato" class="body-section wrap">
-    <div class="contact-block reveal">
-      <div class="contact-art" aria-hidden="true">
-        <span class="stamp stamp-sq"></span>
-        <span class="stamp stamp-dot"></span>
-        <span class="stamp stamp-bar"></span>
-        <span class="stamp stamp-bubble"></span>
-        <span class="stamp stamp-chip"></span>
-      </div>
-      <div class="contact-copy">
-        <h2>Fala comigo!</h2>
-        <p>Se quiser falar de integração, backend ou um problema de sistema legado, me chama. Respondo rápido por e-mail ou LinkedIn.</p>
-        <div class="contact-links">
-          <a href="mailto:armelingu@gmail.com">armelingu@gmail.com</a>
-          <a href="https://linkedin.com/in/gustavoarmelin" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="https://github.com/armelingu" target="_blank" rel="noopener">GitHub</a>
+  <section id="contato" class="body-section">
+    <div class="wrap">
+      <div class="contact-block reveal">
+        <div class="contact-art" aria-hidden="true">
+          <span class="stamp stamp-sq"></span>
+          <span class="stamp stamp-dot"></span>
+          <span class="stamp stamp-bar"></span>
+          <span class="stamp stamp-bubble"></span>
+          <span class="stamp stamp-chip"></span>
+        </div>
+        <div class="contact-copy">
+          <h2>Fala comigo!</h2>
+          <p>Se quiser falar de integração, backend ou um problema de sistema legado, me chama. Respondo rápido por e-mail ou LinkedIn.</p>
+          <div class="contact-links">
+            <a href="mailto:armelingu@gmail.com">armelingu@gmail.com</a>
+            <a href="https://linkedin.com/in/gustavoarmelin" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://github.com/armelingu" target="_blank" rel="noopener">GitHub</a>
+          </div>
         </div>
       </div>
     </div>
@@ -281,10 +336,10 @@
     <div class="footer-links">
       <div class="footer-col">
         <div class="stack-label">Navegação</div>
-        <a href="#sobre">Sobre</a>
-        <a href="#experiencia">Experiência</a>
+        <a href="#cases">Cases</a>
         <a href="#projetos">Projetos</a>
         <a href="#artigos">Artigos</a>
+        <a href="#sobre">Sobre</a>
         <a href="#contato">Contato</a>
       </div>
       <div class="footer-col">
