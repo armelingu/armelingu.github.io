@@ -55,33 +55,3 @@ const io = new IntersectionObserver((entries) => {
   });
 }, { threshold: 0.12 });
 revealEls.forEach((el) => io.observe(el));
-
-// Contador animado (respeita prefers-reduced-motion)
-const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-function animateCounter(el) {
-  const target = parseInt(el.dataset.target, 10) || 0;
-  const prefix = el.dataset.prefix || '';
-  const suffix = el.dataset.suffix || '';
-  if (prefersReducedMotion) {
-    el.textContent = `${prefix}${target}${suffix}`;
-    return;
-  }
-  const duration = 1400;
-  const start = performance.now();
-  function tick(now) {
-    const progress = Math.min((now - start) / duration, 1);
-    const eased = 1 - Math.pow(1 - progress, 3);
-    el.textContent = `${prefix}${Math.round(target * eased)}${suffix}`;
-    if (progress < 1) requestAnimationFrame(tick);
-  }
-  requestAnimationFrame(tick);
-}
-const counterObserver = new IntersectionObserver((entries) => {
-  entries.forEach((entry) => {
-    if (entry.isIntersecting) {
-      animateCounter(entry.target);
-      counterObserver.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.6 });
-document.querySelectorAll('.counter').forEach((el) => counterObserver.observe(el));
