@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Antes de chamar a IA, fiz a versão sem IA | armelingu.</title>
 <meta name="description" content="Transformar foto em estêncil de tatuagem parece trabalho para um modelo generativo. Comecei pelo processamento clássico de imagem, para saber o que a IA precisa superar.">
-<meta name="theme-color" content="#FFF8EC">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="canonical" href="https://armelingu.github.io/artigos/estencil-tatuagem-base-sem-ia.html">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="article">
@@ -14,7 +14,7 @@
 <meta property="og:url" content="https://armelingu.github.io/artigos/estencil-tatuagem-base-sem-ia.html">
 <meta property="og:title" content="Antes de chamar a IA, fiz a versão sem IA">
 <meta property="og:description" content="Transformar foto em estêncil de tatuagem parece trabalho para um modelo generativo. Comecei pelo processamento clássico de imagem, para saber o que a IA precisa superar.">
-<meta property="og:image" content="https://armelingu.github.io/og.png">
+<meta property="og:image" content="https://armelingu.github.io/og.png?v=6d123d6e">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="article:published_time" content="2026-12-27">
@@ -23,11 +23,11 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Antes de chamar a IA, fiz a versão sem IA">
 <meta name="twitter:description" content="Transformar foto em estêncil de tatuagem parece trabalho para um modelo generativo. Comecei pelo processamento clássico de imagem, para saber o que a IA precisa superar.">
-<meta name="twitter:image" content="https://armelingu.github.io/og.png">
+<meta name="twitter:image" content="https://armelingu.github.io/og.png?v=6d123d6e">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Shantell+Sans:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=caeb9081">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..700&family=Big+Shoulders+Display:wght@800&family=JetBrains+Mono:wght@500&family=Shantell+Sans:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=7b8dbac6">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -38,7 +38,7 @@
   "dateModified": "2026-12-27",
   "inLanguage": "pt-BR",
   "url": "https://armelingu.github.io/artigos/estencil-tatuagem-base-sem-ia.html",
-  "image": "https://armelingu.github.io/og.png",
+  "image": "https://armelingu.github.io/og.png?v=6d123d6e",
   "author": {
     "@type": "Person",
     "name": "Gustavo Armelin",
@@ -59,7 +59,7 @@
 
 <header>
   <nav class="nav">
-    <a href="../index.html" class="mark">armelingu.</a>
+    <a href="../index.html" class="mark" aria-label="armelingu.">armelingu<i class="dot"></i></a>
     <ul class="nav-links">
       <li><a href="../index.html#cases">Cases</a></li>
       <li><a href="../index.html#projetos">Projetos</a></li>
@@ -132,6 +132,17 @@
 
   <h2>Onde quebrou</h2>
   <p><strong>Limiar único.</strong> A primeira versão cortava as linhas do lótus no meio. Com o limiar duplo, boa parte do contorno voltou.</p>
+  <div class="toy" id="stencil">
+    <div class="toy-title">Ajuste o limiar</div>
+    <p class="toy-hint">Um lótus desenhado por código, com uma versão reduzida do processo, rodando no seu navegador.</p>
+    <div class="stencil">
+      <canvas width="320" height="230" role="img" aria-label="Lótus em tons de cinza, com pétalas de tom parecido"></canvas>
+      <canvas width="320" height="230" role="img" aria-label="Linhas encontradas no lótus com o limiar escolhido"></canvas>
+    </div>
+    <label><span class="range-row"><span>Limiar mais baixo</span><span>Mais alto</span></span><input type="range" min="5" max="110" value="60" aria-label="Limiar"></label>
+    <div class="toy-foot"><label class="switch"><input type="checkbox" role="switch"> Limiar duplo</label><p role="status"></p></div>
+  </div>
+
   <p><strong>Sombra no fundo.</strong> O pontilhado e a hachura preencheram também o que estava atrás do objeto. Para o algoritmo, fundo escuro e sombra são a mesma coisa.</p>
   <p><strong>Cache.</strong> Uma rodada inteira de testes usou a versão antiga do código, porque o navegador tinha guardado o arquivo. Precisei refazer. Resultado de teste sem a versão que o gerou não vale muito.</p>
 
@@ -171,7 +182,7 @@
 <footer>
   <div class="wrap footer-inner">
     <div class="footer-brand">
-      <a href="../index.html" class="mark">armelingu.</a>
+      <a href="../index.html" class="mark" aria-label="armelingu.">armelingu<i class="dot"></i></a>
       <p>Build, integrate, scale. All days.</p>
     </div>
     <div class="footer-links">
@@ -198,6 +209,7 @@
   </div>
 </footer>
 
-<script src="../script.js"></script>
+<script src="../script.js?v=49825584"></script>
+<script src="../artigos.js?v=666550ad"></script>
 </body>
 </html>
